@@ -1,5 +1,7 @@
 # ALPS Residency Task Scheduler
 
+[![gitcgr](https://gitcgr.com/badge/alagesan/alps-scheduler.svg)](https://gitcgr.com/alagesan/alps-scheduler)
+
 A comprehensive task scheduling and management system for ALPS Residency Madurai that sends automated email reminders twice daily and provides a Progressive Web App (PWA) interface for viewing and managing tasks.
 
 ## Features
